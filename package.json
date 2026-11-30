@@ -1,6 +1,6 @@
 {
   "name": "botly-astro-template",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Botly is a multi-page Astro 7 + Tailwind CSS v4 template for a marketing-automation SaaS, with sections that can each be installed on their own.",
