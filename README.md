@@ -80,6 +80,19 @@ Sections:
   template's `theme.css` and adopt yours when you define the same names;
 - show content without JavaScript and stay still with reduced motion.
 
+## Add one section to another project
+
+Every section in Botly is also its own product on Aymu. If you only want the pricing table or the hero in a
+site you already have, your AI coding tool can add it for you. Connect the [Aymu MCP server](https://aymu.dev/mcp?utm_source=github&utm_medium=readme&utm_campaign=botly&utm_content=mcp)
+(it signs you in through your browser, no API key) or run:
+
+```bash
+npx aymu add section <section id>
+```
+
+You'll find the id and a ready prompt on each section's page on [aymu.dev](https://aymu.dev/templates/botly?utm_source=github&utm_medium=readme&utm_campaign=botly&utm_content=sections). A free
+Aymu account is enough for Botly's sections. You see the planned file changes before anything is written.
+
 ## Photos
 
 The sample pages hotlink free photos from Unsplash (`images.unsplash.com`); no photo file ships in this
@@ -93,6 +106,19 @@ neutral photo slot.
 All names, companies, quotes, logos, app names, figures and articles are fictional samples. Replace
 them before you publish. Brand marks in the logo strip, testimonials and integration pills are original
 drawings for invented names.
+
+## More templates in this style
+
+Botly is free. These paid templates on Aymu have a similar look, and come with the same section by section
+install.
+
+<table><tr>
+<td width="33%" valign="top"><a href="https://aymu.dev/templates/glassy?utm_source=github&utm_medium=readme&utm_campaign=botly&utm_content=more-glassy"><img src="https://media.aymu.dev/media/ast_01m8e2anp3fnh17kch238zm71s/1280.png" alt="Glassy Astro template"></a><br><b>Glassy</b><br>SaaS landing page with pastel bento cards</td>
+<td width="33%" valign="top"><a href="https://aymu.dev/templates/tasky?utm_source=github&utm_medium=readme&utm_campaign=botly&utm_content=more-tasky"><img src="https://media.aymu.dev/media/ast_01m8e40z7f3f2xnyz1dfzd9xj0/1280.png" alt="Tasky Astro template"></a><br><b>Tasky</b><br>Bright task app SaaS with dashboard mockups</td>
+<td width="33%" valign="top"><a href="https://aymu.dev/templates/medly?utm_source=github&utm_medium=readme&utm_campaign=botly&utm_content=more-medly"><img src="https://media.aymu.dev/media/ast_01m8nwjd5czx489dkj3gmxsza8/1280.png" alt="Medly Astro template"></a><br><b>Medly</b><br>Light health tech site with a product bento</td>
+</tr></table>
+
+See all of them at [aymu.dev](https://aymu.dev/?utm_source=github&utm_medium=readme&utm_campaign=botly&utm_content=more-all).
 
 ## Licence
 
